@@ -107,7 +107,7 @@ property of the pre-configured slot, not the request. Device/geo are derived ser
 
 The response may include `Set-Cookie: _an_id=…`. Clients that maintain a cookie jar (browser,
 mobile with persistent cookie store) **should** persist and resend it — it stabilizes the
-per-user identity used for frequency capping, retargeting, and the attention dividend. Server-side
+per-user identity used for frequency capping and retargeting. Server-side
 SDKs proxying many users must **not** share one cookie across users (see §8).
 
 The value is **signed**: `<uuid>.<base64 HMAC>` (a bare legacy UUID is still accepted and
